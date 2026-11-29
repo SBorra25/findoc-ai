@@ -20,7 +20,7 @@
     "must_refuse": false
   },
   {
-    "question": "What percentage of active customers use digital services?",
+    "question": "Digital adoption reached what percentage of active customers?",
     "must_contain": ["78 percent"],
     "must_refuse": false
   },
