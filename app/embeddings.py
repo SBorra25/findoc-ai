@@ -30,7 +30,7 @@ def _tokens(text):
     comparison."""
     return [
         token for token in re.findall(r"[a-z0-9]+", text.lower())
-        if token not in STOPWORDS
+        if len(token) > 1 and token not in STOPWORDS
     ]
 
 
