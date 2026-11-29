@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How much did total revenue grow compared with the prior year?",
+    "must_contain": ["6.8 billion"],
+    "must_refuse": false
+  },
+  {
+    "question": "What was the Common Equity Tier 1 capital ratio?",
+    "must_contain": ["11.8 percent"],
+    "must_refuse": false
+  },
+  {
+    "question": "What percentage of loans were non-performing?",
+    "must_contain": ["0.9 percent"],
+    "must_refuse": false
+  },
+  {
+    "question": "What unemployment rate was used in the severe stress test?",
+    "must_contain": ["9 percent"],
+    "must_refuse": false
+  },
+  {
+    "question": "What percentage of active customers use digital services?",
+    "must_contain": ["78 percent"],
+    "must_refuse": false
+  },
+  {
+    "question": "What is the chief executive's salary?",
+    "must_contain": [],
+    "must_refuse": true
+  }
+]
