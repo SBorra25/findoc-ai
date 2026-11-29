@@ -1,0 +1,23 @@
+# FinDoc AI — Continuous Integration (CI)
+# On every push and every pull request, GitHub automatically:
+#   1. sets up Python, 2. installs the requirements,
+#   3. runs the unit tests, 4. runs the golden-set evaluation.
+# A green tick means nothing is broken.
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run unit tests
+        run: python -m pytest tests/ -q
+      - name: Run golden-set evaluation
+        run: python evaluation/evaluate.py
