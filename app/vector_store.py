@@ -49,7 +49,7 @@ class VectorStore:
             chunk_words = set(_tokens(chunk.text))
             keyword_score = len(question_words & chunk_words) / \
                 max(1, len(question_words))
-            final_score = 0.7 * semantic_score + 0.3 * keyword_score
+            final_score = 0.5 * semantic_score + 0.5 * keyword_score
             scored.append((chunk, final_score))
         scored.sort(key=lambda item: item[1], reverse=True)
         return scored[:top_k]
