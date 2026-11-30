@@ -35,8 +35,12 @@ def load_store():
 st.set_page_config(page_title="FinDoc AI", page_icon="📄")
 st.title("FinDoc AI — Financial Document Intelligence")
 st.write(
-    "Ask a question about the sample annual report. "
-    "Answers come only from the document, with sources."
+    "**Try asking:**\n"
+    "- What was the Common Equity Tier 1 capital ratio?\n"
+    "- How much did total revenue grow compared with the prior year?\n"
+    "- What unemployment rate was used in the severe stress test?\n"
+    "- What is the chief executive's salary? "
+    "*(not in the document — watch it refuse)*"
 )
 
 store = load_store()
